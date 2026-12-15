@@ -1,0 +1,4 @@
+{"text":"почему кошка боится огурца?","kind":"why","seed":[{"s":"огурец","p":"Startles","o":"кошка","w":0.9},{"s":"огурец","p":"Causes","o":"стресс","w":0.9}],"expect_contains":["кошк","Огурец"],"expect_absent":[]}
+{"text":"кто больше: Аня или Вера?","kind":"transitive","seed":[{"s":"Аня","p":"GreaterThan","o":"Борис","w":0.9},{"s":"Борис","p":"GreaterThan","o":"Вера","w":0.9}],"expect_contains":["Аня","Вера","больше"],"expect_absent":["Вера больше"]}
+{"text":"почему кошка боится огурца?","kind":"no_path","seed":[],"expect_contains":[],"expect_absent":["пугает кошку","боится огурца"]}
+{"text":"почему кошка боится огурца?","kind":"why_below_gate","seed":[{"s":"огурец","p":"Startles","o":"кошка","w":0.55}],"expect_contains":["не знаю точной причины","кошк"],"expect_absent":["пугает кошку","Судя по статье"]}
