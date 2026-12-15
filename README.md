@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/milsidie/whyed-code/actions/workflows/ci.yml/badge.svg)](https://github.com/milsidie/whyed-code/actions/workflows/ci.yml)
 [![Release](https://github.com/milsidie/whyed-code/actions/workflows/release.yml/badge.svg)](https://github.com/milsidie/whyed-code/actions/workflows/release.yml)
-![Version](https://img.shields.io/badge/version-0.8.3-2ea44f)
+![Version](https://img.shields.io/badge/version-0.8.4-2ea44f)
 
 **Whyed Code** — локальная русскоязычная собеседница, которая живёт прямо на вашем компьютере: в консоли и в настольном приложении (Tauri). Она общается по-русски, помнит о вас, ищет статьи в Википедии, считает примеры, пишет код на Rust и умеет аккуратно работать с файлами проекта и системой Windows 11.
 

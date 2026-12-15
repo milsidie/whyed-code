@@ -4,7 +4,7 @@ resolver = "2"
 
 [package]
 name = "whyed-code"
-version = "0.8.3"
+version = "0.8.4"
 edition = "2021"
 
 [dependencies]

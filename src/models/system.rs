@@ -1,7 +1,10 @@
 use std::fs::OpenOptions;
 use std::io::Write;
 use std::path::{Path, PathBuf};
-use std::process::{Command, Stdio};
+#[cfg(windows)]
+use std::process::Command;
+#[cfg(windows)]
+use std::process::Stdio;
 
 pub const MAX_OUTPUT_CHARS: usize = 12_000;
 
@@ -404,6 +407,7 @@ pub fn log_sys_action(action: &SysAction, detail: &str, ok: bool) {
         });
 }
 
+#[cfg(windows)]
 fn decode_windows_output(bytes: &[u8]) -> String {
     if let Ok(text) = std::str::from_utf8(bytes) {
         return text.to_string();
@@ -424,6 +428,7 @@ fn decode_windows_output(bytes: &[u8]) -> String {
     out
 }
 
+#[cfg(windows)]
 fn truncate_output(text: &str) -> String {
     let total = text.chars().count();
     if total > MAX_OUTPUT_CHARS {
@@ -437,6 +442,7 @@ fn truncate_output(text: &str) -> String {
     }
 }
 
+#[cfg(windows)]
 fn run_output(mut command: Command, action: &SysAction) -> Result<String, String> {
     eprintln!("[sys] {}", describe_action(action));
     let output = command
