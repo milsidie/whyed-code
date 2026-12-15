@@ -1,6 +1,6 @@
 [package]
 name = "whyed-code-tauri"
-version = "0.8.4"
+version = "0.8.5"
 description = "Whyed Code"
 authors = ["milsidie"]
 edition = "2021"

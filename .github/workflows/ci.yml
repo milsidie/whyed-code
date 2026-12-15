@@ -80,6 +80,6 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: whyed-code-windows-${{ github.sha }}
-          path: src-tauri/target/release/whyed-code-tauri.exe
+          path: target/release/whyed-code-tauri.exe
           if-no-files-found: error
           retention-days: 7
