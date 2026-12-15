@@ -4056,7 +4056,7 @@ dependencies = [
 
 [[package]]
 name = "whyed-code"
-version = "0.8.1"
+version = "0.8.3"
 dependencies = [
  "chrono",
  "crossterm",
@@ -4068,7 +4068,7 @@ dependencies = [
 
 [[package]]
 name = "whyed-code-tauri"
-version = "0.8.1"
+version = "0.8.3"
 dependencies = [
  "reqwest 0.12.28",
  "serde",
