@@ -1,0 +1,59 @@
+# Rust / Cargo builds
+target/
+src-tauri/target/
+*.pdb
+
+# Frontend (Vite + React)
+node_modules/
+dist/
+web_src/dist/
+*.local
+*.tsbuildinfo
+.vite/
+
+# Tauri generated files
+src-tauri/gen/schemas/
+
+# Local installer bundles dropped in the workspace root
+/*.exe
+/*.msi
+/*.dmg
+/*.AppImage
+/*.deb
+/*.rpm
+
+# Environment secrets and local overrides
+.env
+.env.*
+!.env.example
+
+# Whyed local runtime data (only if HOME/env overrides point inside the repo;
+# the tracked .whyed/ directory with SKILLS.md copy is NOT ignored)
+.whyed_history
+.whyed_session.json
+.whyed_memory.json*
+.whyed_learned.json*
+.whyed_kg.json*
+.whyed_feedback.jsonl
+.whyed_traces.jsonl
+.whyed_sys_log.jsonl
+.whyed_cache/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.tmp*
+*.bak
+
+# Editors and OS noise
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/

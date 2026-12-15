@@ -1,0 +1,96 @@
+.splash-container {
+  position: fixed;
+  inset: 0;
+  background-color: #17181b;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  overflow: hidden;
+  user-select: none;
+  transition: opacity 0.8s ease;
+}
+
+.splash-container.fade-out {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.splash-wallpaper {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: 
+    radial-gradient(64% 70% at 6% -8%, rgba(188, 194, 204, 0.16), transparent 70%),
+    radial-gradient(54% 62% at 104% 108%, rgba(188, 194, 204, 0.09), transparent 70%),
+    url('https://knice.tech/mock/doodles.svg');
+  background-size: 100% 100%, 100% 100%, 720px 720px;
+  opacity: 0.8;
+  z-index: 0;
+}
+
+.splash-wallpaper::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: inherit;
+  filter: brightness(0) invert(1) blur(1px);
+  opacity: 0.15;
+}
+
+.splash-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  gap: 24px;
+}
+
+.splash-logo {
+  font-family: 'Neucha', cursive;
+  font-size: 72px;
+  color: #ececef;
+  letter-spacing: 2px;
+  animation: splash-pulse 2s infinite ease-in-out;
+  text-shadow: 0 4px 20px rgba(0,0,0,0.5);
+}
+
+.splash-progress-container {
+  width: 240px;
+  height: 4px;
+  background-color: #2a2a2c;
+  border-radius: 4px;
+  overflow: hidden;
+  position: relative;
+}
+
+.splash-progress {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  background-color: #bcc2cc;
+  border-radius: 4px;
+  box-shadow: 0 0 12px #bcc2cc;
+  transition: width 3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.splash-status {
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  color: #a1a1a6;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.splash-status.visible {
+  opacity: 1;
+}
+
+@keyframes splash-pulse {
+  0%, 100% { opacity: 0.8; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.02); }
+}

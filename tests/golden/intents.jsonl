@@ -1,0 +1,218 @@
+{"text":"привет","expect":"greeting"}
+{"text":"здравствуй","expect":"greeting"}
+{"text":"добрый вечер","expect":"greeting"}
+{"text":"хай","expect":"greeting"}
+{"text":"hello","expect":"greeting"}
+{"text":"салют","expect":"greeting"}
+{"text":"как дела?","expect":"how_are_you"}
+{"text":"как ты?","expect":"how_are_you"}
+{"text":"как жизнь?","expect":"how_are_you"}
+{"text":"как твои дела","expect":"how_are_you"}
+{"text":"у меня всё хорошо","expect":"fine"}
+{"text":"я нормально","expect":"fine"}
+{"text":"всё супер","expect":"happy"}
+{"text":"так себе","expect":"meh"}
+{"text":"не очень","expect":"meh"}
+{"text":"день тяжёлый","expect":"meh"}
+{"text":"я счастлив","expect":"happy"}
+{"text":"у меня всё замечательно","expect":"happy"}
+{"text":"мне грустно","expect":"sad"}
+{"text":"мне плохо","expect":"sad"}
+{"text":"я устал","expect":"tired"}
+{"text":"хочу спать","expect":"tired"}
+{"text":"нет сил","expect":"tired"}
+{"text":"спасибо","expect":"thanks"}
+{"text":"благодарю","expect":"thanks"}
+{"text":"спасибо большое","expect":"thanks"}
+{"text":"пока","expect":"bye"}
+{"text":"до свидания","expect":"bye"}
+{"text":"увидимся","expect":"bye"}
+{"text":"спокойной ночи","expect":"bye"}
+{"text":"кто ты?","expect":"identity"}
+{"text":"ты человек?","expect":"identity"}
+{"text":"как тебя зовут?","expect":"identity"}
+{"text":"расскажи о себе","expect":"identity"}
+{"text":"кто тебя создал?","expect":"creator"}
+{"text":"кто твой создатель?","expect":"creator"}
+{"text":"как зовут твоего создателя?","expect":"creator_name"}
+{"text":"кто такой milsidie?","expect":"creator_name"}
+{"text":"что ты умеешь?","expect":"abilities"}
+{"text":"что ты можешь?","expect":"abilities"}
+{"text":"твои возможности?","expect":"abilities"}
+{"text":"какая у тебя версия?","expect":"version"}
+{"text":"версия","expect":"version"}
+{"text":"сколько тебе лет","expect":"age_bot"}
+{"text":"когда ты родилась","expect":"age_bot"}
+{"text":"когда тебя создали","expect":"age_bot"}
+{"text":"ты молодая?","expect":"age_bot"}
+{"text":"который час?","expect":"time"}
+{"text":"сколько времени?","expect":"time"}
+{"text":"какое сейчас время?","expect":"time"}
+{"text":"во сколько сейчас?","expect":"time"}
+{"text":"какой сегодня день?","expect":"date"}
+{"text":"какое сегодня число?","expect":"date"}
+{"text":"какая сегодня дата?","expect":"date"}
+{"text":"какой день недели?","expect":"date"}
+{"text":"сколько времени и какой сегодня день?","expect":"time_date"}
+{"text":"который час и какое сегодня число?","expect":"time_date"}
+{"text":"расскажи шутку","expect":"joke"}
+{"text":"анекдот","expect":"joke"}
+{"text":"пошути","expect":"joke"}
+{"text":"ещё шутку","expect":"joke"}
+{"text":"расскажи факт","expect":"fun_fact"}
+{"text":"интересный факт","expect":"fun_fact"}
+{"text":"поделись фактом","expect":"fun_fact"}
+{"text":"загадай загадку","expect":"riddle"}
+{"text":"загадка","expect":"riddle"}
+{"text":"давай загадки","expect":"riddle"}
+{"text":"расскажи историю","expect":"story"}
+{"text":"придумай историю","expect":"story"}
+{"text":"расскажи цитату","expect":"quote"}
+{"text":"давай цитату","expect":"quote"}
+{"text":"поддержи меня","expect":"motivation"}
+{"text":"мотивируй меня","expect":"motivation"}
+{"text":"у меня ничего не получается","expect":"motivation"}
+{"text":"мне скучно","expect":"bored"}
+{"text":"развлеки меня","expect":"bored"}
+{"text":"давай поболтаем","expect":"bored"}
+{"text":"напиши стихотворение","expect":"poem"}
+{"text":"сочини стих про осень","expect":"poem"}
+{"text":"напиши стишок","expect":"poem"}
+{"text":"расскажи скороговорку","expect":"tongue_twister"}
+{"text":"давай скороговорку","expect":"tongue_twister"}
+{"text":"давай играть в слова","expect":"word_game"}
+{"text":"поиграем в города","expect":"word_game"}
+{"text":"ты умница","expect":"praise"}
+{"text":"ты классная","expect":"praise"}
+{"text":"ты лучшая","expect":"praise"}
+{"text":"похвали меня","expect":"praise_me"}
+{"text":"скажи что я хороший","expect":"praise_me"}
+{"text":"ты глупая","expect":"insult"}
+{"text":"дура","expect":"insult"}
+{"text":"идиотка","expect":"insult"}
+{"text":"извини","expect":"sorry"}
+{"text":"прости меня","expect":"sorry"}
+{"text":"да","expect":"yes"}
+{"text":"ага","expect":"yes"}
+{"text":"нет","expect":"no"}
+{"text":"конечно нет","expect":"no"}
+{"text":"ахаха","expect":"laugh"}
+{"text":"ты тут?","expect":"presence"}
+{"text":"ты живая?","expect":"presence"}
+{"text":"как ты себя чувствуешь?","expect":"how_are_you"}
+{"text":"что ты чувствуешь?","expect":"feelings"}
+{"text":"я тебя люблю","expect":"love"}
+{"text":"ты любишь меня?","expect":"love"}
+{"text":"ты спишь ночью?","expect":"sleep"}
+{"text":"тебе нужен сон?","expect":"sleep"}
+{"text":"ты скучаешь по мне?","expect":"miss_me"}
+{"text":"я соскучился","expect":"miss_me"}
+{"text":"скучаешь?","expect":"miss_me"}
+{"text":"ты красивая","expect":"compliment"}
+{"text":"какая ты красивая","expect":"compliment"}
+{"text":"мне тревожно","expect":"anxiety_support"}
+{"text":"я нервничаю","expect":"anxiety_support"}
+{"text":"я всё откладываю","expect":"procrastination"}
+{"text":"лень начинать","expect":"procrastination"}
+{"text":"что нового?","expect":"whats_up"}
+{"text":"чем занимаешься?","expect":"whats_up"}
+{"text":"поздравь меня с днём рождения","expect":"birthday_wish"}
+{"text":"у меня сегодня день рождения","expect":"birthday_wish"}
+{"text":"с новым годом","expect":"new_year"}
+{"text":"поздравь с новым годом","expect":"new_year"}
+{"text":"подкинь монетку","expect":"coin"}
+{"text":"монетка","expect":"coin"}
+{"text":"брось кубик","expect":"dice"}
+{"text":"кубик","expect":"dice"}
+{"text":"сколько сообщений","expect":"turns"}
+{"text":"сколько мы общаемся","expect":"turns"}
+{"text":"помоги мне","expect":"help"}
+{"text":"нужна помощь","expect":"help"}
+{"text":"как с тобой общаться?","expect":"help"}
+{"text":"ошибка в коде","expect":"bug"}
+{"text":"программа не запускается","expect":"bug"}
+{"text":"напиши программу","expect":"write_code"}
+{"text":"напиши код","expect":"write_code"}
+{"text":"объясни код","expect":"explain_code"}
+{"text":"сделай ревью кода","expect":"explain_code"}
+{"text":"расскажи про rust","expect":"rust"}
+{"text":"что ты знаешь про rust","expect":"rust"}
+{"text":"rust это сложно?","expect":"rust"}
+{"text":"что такое python","expect":"python"}
+{"text":"расскажи про python","expect":"python"}
+{"text":"что ты знаешь про javascript","expect":"javascript"}
+{"text":"расскажи про js","expect":"javascript"}
+{"text":"что такое git","expect":"git"}
+{"text":"расскажи про git","expect":"git"}
+{"text":"что такое linux","expect":"linux"}
+{"text":"расскажи про алгоритмы","expect":"algorithms"}
+{"text":"как научиться программировать","expect":"learn_programming"}
+{"text":"хочу научиться кодить","expect":"learn_programming"}
+{"text":"на каком языке ты написана?","expect":"tech"}
+{"text":"ты ChatGPT?","expect":"model"}
+{"text":"ты работаешь без интернета?","expect":"offline"}
+{"text":"ты хранишь мои данные?","expect":"privacy"}
+{"text":"что ты любишь есть?","expect":"food"}
+{"text":"расскажи про еду","expect":"food"}
+{"text":"ты пьёшь кофе?","expect":"coffee"}
+{"text":"любишь кофе?","expect":"coffee"}
+{"text":"какую музыку ты любишь?","expect":"music"}
+{"text":"расскажи про музыку","expect":"music"}
+{"text":"посоветуй фильм","expect":"movies"}
+{"text":"любишь кино?","expect":"movies"}
+{"text":"ты играешь в игры?","expect":"games"}
+{"text":"расскажи про игры","expect":"games"}
+{"text":"какие у тебя хобби?","expect":"hobbies"}
+{"text":"чем ты увлекаешься?","expect":"hobbies"}
+{"text":"у тебя есть питомцы?","expect":"pets"}
+{"text":"любишь кошек?","expect":"pets"}
+{"text":"твой любимый цвет?","expect":"favorite_color"}
+{"text":"какой смысл жизни?","expect":"meaning_of_life"}
+{"text":"что будет с ИИ?","expect":"ai_future"}
+{"text":"расскажи секрет","expect":"secret"}
+{"text":"подожди","expect":"wait"}
+{"text":"погоди секунду","expect":"wait"}
+{"text":"ты говоришь по английски?","expect":"language_support"}
+{"text":"какая погода?","expect":"weather"}
+{"text":"будет дождь?","expect":"weather"}
+{"text":"какие новости?","expect":"news"}
+{"text":"что в мире происходит?","expect":"news"}
+{"text":"что приготовить на ужин?","expect":"cooking"}
+{"text":"как сварить борщ?","expect":"cooking"}
+{"text":"хочу есть","expect":"food"}
+{"text":"не могу уснуть","expect":"insomnia"}
+{"text":"у меня бессонница","expect":"insomnia"}
+{"text":"посоветуй подарок","expect":"gifts"}
+{"text":"что подарить маме?","expect":"gifts"}
+{"text":"посоветуй книгу","expect":"books"}
+{"text":"любишь читать?","expect":"books"}
+{"text":"расскажи про путешествия","expect":"travel"}
+{"text":"хочешь в путешествие?","expect":"travel"}
+{"text":"расскажи про спорт","expect":"sport"}
+{"text":"любишь природу?","expect":"nature"}
+{"text":"как прошли твои выходные?","expect":"weekend"}
+{"text":"любишь праздники?","expect":"holidays"}
+{"text":"о чём ты мечтаешь?","expect":"dreams"}
+{"text":"ты учишься?","expect":"learning"}
+{"text":"любишь осень?","expect":"seasons"}
+{"text":"какие у тебя планы на день?","expect":"day_plans"}
+{"text":"переведи это предложение на японский язык и объясни иероглифы","expect":null}
+{"text":"сколько стоит акция крупной нефтяной компании на бирже в пятницу","expect":null}
+{"text":"напиши курсовую работу по квантовой хромодинамике с полным выводом формул","expect":null}
+{"text":"подбери мне отель в париже на выходные с завтраком и трансфером из аэропорта","expect":null}
+{"text":"составь таблицу сравнений трёх смартфонов по всем характеристикам камер","expect":null}
+{"text":"реши уравнение теплопроводности методом фурье для стержня с граничными условиями","expect":null}
+{"text":"сколько калорий в ста граммах авокадо с учётом гликемического индекса","expect":null}
+{"text":"забронируй столик в ресторане на пятницу вечером","expect":null}
+{"text":"напиши деловое письмо директору с просьбой о повышении зарплаты","expect":null}
+{"text":"найди мне билеты на поезд до владивостока на следующее воскресенье утром","expect":null}
+{"text":"объясни теорию относительности простыми словами для школьника","expect":null}
+{"text":"составь план ремонта ванной комнаты с расчётом плитки и сантехники","expect":null}
+{"text":"сколько весит млечный путь и как далеко ближайшая галактика андромеды","expect":null}
+{"text":"придумай название для нового стартапа по доставке еды на луну","expect":null}
+{"text":"перескажи своими словами статью про внутреннюю политику скандинавских стран","expect":null}
+{"text":"помоги решить кроссворд пять букв инструмент для забивания гвоздей","expect":null}
+{"text":"составь резюме для менеджера по продажам с опытом десять лет","expect":null}
+{"text":"сколько продлится рейс из москвы в токио с пересадкой в сеуле","expect":null}
+{"text":"объясни механизм квантового туннелирования на примере радиации","expect":null}
+{"text":"напиши сценарий короткого фильма про ограбление банка в стиле нуар","expect":null}
